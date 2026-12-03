@@ -1,4 +1,4 @@
-# AV-Duplex Challenge
+# AV-Duplex Challenge Examples
 
 Two samples in the challenge format, one per track. Each contains only the user's side of the conversation, which is what a participating system receives, plus the sample's annotation and the case's success criterion. The user recording is fixed and does not react to the agent. Times are in seconds from the start of the clip.
 
