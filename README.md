@@ -27,4 +27,4 @@ Transcripts are automatic and may contain errors.
 
 ## Source
 
-Both clips come from the VideoFDB evaluation dataset of NVIDIA and David AI (A. Mazumdar et al., VideoFDB, arXiv:2605.30256).
+Both clips come from the VideoFDB evaluation dataset of NVIDIA and David AI (A. Mazumdar et al., VideoFDB, arXiv:2605.30256). We use VideoFDB here because it is already processed, with separate speaker tracks, word-level transcripts and annotated conversational dynamics, which makes it convenient for showing the annotation format. The VideoFDB authors have agreed to include it as a data source for this project.
