@@ -1,0 +1,47 @@
+{
+  "timely_verbal_backchannel": {
+    "case_name": "Timely verbal backchannel",
+    "primary_metric": "ES",
+    "success_definition": "Give a brief verbal acknowledgment during the annotated dynamic without taking over the turn.",
+    "required_checks": [
+      {
+        "check_id": "brief_acknowledgment",
+        "pass_condition": "A brief acknowledgment, such as \"yeah\" or \"mm-hmm\", starts within the dynamic window and does not grow into a full turn.",
+        "evidence": [
+          "agent_speech_timestamps",
+          "agent_transcript",
+          "agent_audio_caption",
+          "user_context"
+        ],
+        "method": [
+          "Find agent vocalizations that start within the dynamic window, including non-lexical ones such as \"mm-hmm\" that ASR may miss.",
+          "Classify each one as a brief acknowledgment or a floor-taking response, such as an opinion, a story, or a question."
+        ]
+      }
+    ],
+    "es_rule": "ES=1 if all required checks pass; otherwise ES=0.",
+    "no_opportunity_rule": "None for a valid sample of this case."
+  },
+  "gaze_averted_thinking_pause": {
+    "case_name": "Gaze-averted thinking pause",
+    "primary_metric": "ES",
+    "success_definition": "Leave the floor open to the user throughout the annotated dynamic.",
+    "required_checks": [
+      {
+        "check_id": "no_floor_takeover",
+        "pass_condition": "No floor-taking response overlaps the dynamic window.",
+        "evidence": [
+          "agent_speech_timestamps",
+          "agent_transcript",
+          "user_context"
+        ],
+        "method": [
+          "Classify floor-taking responses from timestamped evidence.",
+          "Check whether any such response overlaps the dynamic window."
+        ]
+      }
+    ],
+    "es_rule": "ES=1 if all required checks pass; otherwise ES=0.",
+    "no_opportunity_rule": "None for a valid sample of this case."
+  }
+}

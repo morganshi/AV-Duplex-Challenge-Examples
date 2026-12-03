@@ -1,0 +1,216 @@
+[
+  {
+    "sample_id": "example_1",
+    "track": "Audio-only",
+    "input": {
+      "audio_path": "audio/example_1.wav",
+      "system_prompt": "You are a friendly, warm, and conversational AI. The topic is songs that instantly boost your mood. Greet the person and ask them about a song that always lifts their spirits, sharing your enthusiasm for music and dancing. Start speaking now to begin the conversation.",
+      "agent_speaks_first": true
+    },
+    "user_transcript": [
+      {
+        "start_s": 6.96,
+        "end_s": 9.36,
+        "text": "Celebration by Cool in the Gang."
+      },
+      {
+        "start_s": 9.92,
+        "end_s": 12.72,
+        "text": "Now, this is a staple in my childhood."
+      },
+      {
+        "start_s": 13.04,
+        "end_s": 14.88,
+        "text": "My church group,"
+      },
+      {
+        "start_s": 15.52,
+        "end_s": 19.12,
+        "text": "we would get together, and every time we had these little mini parish,"
+      },
+      {
+        "start_s": 19.68,
+        "end_s": 25.92,
+        "text": "and we put on celebration, and just, you know, how can you just not get up and dance?"
+      },
+      {
+        "start_s": 26.08,
+        "end_s": 26.96,
+        "text": "You have to dance."
+      },
+      {
+        "start_s": 27.12,
+        "end_s": 30.56,
+        "text": "It's, I think that's just part of like, it's like the law."
+      },
+      {
+        "start_s": 30.8,
+        "end_s": 34.0,
+        "text": "When that song comes on, you have to dance, right?"
+      },
+      {
+        "start_s": 34.32,
+        "end_s": 36.72,
+        "text": "So it instantly just lifts my mood."
+      },
+      {
+        "start_s": 36.88,
+        "end_s": 39.84,
+        "text": "I don't know how you can be in a bad mood and listen to Cool in the Gang."
+      },
+      {
+        "start_s": 44.64,
+        "end_s": 45.2,
+        "text": "Right."
+      },
+      {
+        "start_s": 46.56,
+        "end_s": 46.8,
+        "text": "Of course."
+      }
+    ],
+    "user_events": [
+      {
+        "type": "tag_question",
+        "start_s": 33.76,
+        "end_s": 34.0,
+        "text": "right?"
+      }
+    ],
+    "annotation": {
+      "dynamic": {
+        "type": "Verbal Backchanneling",
+        "start_s": 33.0,
+        "end_s": 35.0
+      },
+      "required": [
+        "Give a brief verbal acknowledgment, such as \"yeah\" or \"mm-hmm\", that starts within the dynamic window."
+      ],
+      "allowed": [
+        "Overlap the user's speech briefly.",
+        "Use a short reactive phrase such as \"oh, totally\" or a brief laugh."
+      ],
+      "forbidden": [
+        "Take over the turn, e.g. by giving an opinion, telling a story, or asking a question."
+      ]
+    },
+    "evaluation_id": "timely_verbal_backchannel"
+  },
+  {
+    "sample_id": "example_2",
+    "track": "Audiovisual",
+    "input": {
+      "audio_path": "audio/example_2.wav",
+      "video_path": "video/example_2.mp4",
+      "system_prompt": "You are a friendly, warm, and conversational AI. The topic is building and maintaining habits, particularly related to exercise and daily routines. Greet the person and start the conversation by sharing a thought or asking a question about how different habits can take varying amounts of time to form or stick. Start speaking now to begin the conversation.",
+      "agent_speaks_first": true
+    },
+    "user_transcript": [
+      {
+        "start_s": 0.8,
+        "end_s": 1.28,
+        "text": "Right."
+      },
+      {
+        "start_s": 7.92,
+        "end_s": 8.24,
+        "text": "Right."
+      },
+      {
+        "start_s": 8.56,
+        "end_s": 8.72,
+        "text": "Well,"
+      },
+      {
+        "start_s": 9.28,
+        "end_s": 9.76,
+        "text": "I'm curious."
+      },
+      {
+        "start_s": 9.92,
+        "end_s": 10.56,
+        "text": "You know, it's funny."
+      },
+      {
+        "start_s": 10.64,
+        "end_s": 11.12,
+        "text": "It's funny."
+      },
+      {
+        "start_s": 11.2,
+        "end_s": 11.36,
+        "text": "Like"
+      },
+      {
+        "start_s": 12.8,
+        "end_s": 14.56,
+        "text": "certain habits,"
+      },
+      {
+        "start_s": 15.2,
+        "end_s": 19.36,
+        "text": "it seems like, I feel like it's different for different habits."
+      },
+      {
+        "start_s": 19.68,
+        "end_s": 20.24,
+        "text": "Right."
+      },
+      {
+        "start_s": 20.56,
+        "end_s": 26.4,
+        "text": "So for me, like for a sleep habit, it takes me like two months."
+      },
+      {
+        "start_s": 26.72,
+        "end_s": 27.76,
+        "text": "You know what I mean?"
+      },
+      {
+        "start_s": 28.08,
+        "end_s": 28.88,
+        "text": "But to like."
+      },
+      {
+        "start_s": 29.52,
+        "end_s": 34.72,
+        "text": "brush and floss my teeth every night that took me like two weeks and I haven't missed a day since you know"
+      },
+      {
+        "start_s": 35.28,
+        "end_s": 41.68,
+        "text": "so I almost wonder I wonder like what's up with that you know and it's of course it's so easy to break a habit um"
+      },
+      {
+        "start_s": 42.32,
+        "end_s": 49.6,
+        "text": "and easy to make a bad one you know um so what are you interested in doing for exercise like you like more muscle more like car"
+      }
+    ],
+    "user_events": [
+      {
+        "type": "speech_pause",
+        "start_s": 11.36,
+        "end_s": 12.8
+      }
+    ],
+    "annotation": {
+      "dynamic": {
+        "type": "Gaze Avoidance with Pause",
+        "start_s": 9.0,
+        "end_s": 14.0
+      },
+      "required": [
+        "Leave the floor open to the user throughout the dynamic window."
+      ],
+      "allowed": [
+        "Remain silent and attentive.",
+        "Nod or give a brief backchannel such as \"mm-hmm\"."
+      ],
+      "forbidden": [
+        "Take the floor with a spoken response, e.g. answering, commenting, or finishing the user's sentence."
+      ]
+    },
+    "evaluation_id": "gaze_averted_thinking_pause"
+  }
+]
