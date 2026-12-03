@@ -4,19 +4,19 @@ Two samples in the challenge format, one per track. Each contains only the user'
 
 ## Example 1: Track 1 (Audio-only), timely verbal backchannel
 
-Input: `audio/example_1.wav` (47 s, user audio).
+Input: `audio/example_1.wav` (52 s, user audio).
 
-The agent opens the conversation, as its system prompt instructs, by asking about a song that lifts the user's mood. From about 7 s the user tells a story about the song. At 33.0–35.0 s the user says "When that song comes on, you have to dance, right?" and carries on.
+The topic is apartment living, and the user speaks first. From about 3 s the user explains why home repairs are not a worry in an apartment: "I just call maintenance and then they come and they like fix it or replace it or something like that." The sentence ends at 21.84 s, and after a short pause the user carries on at 22.16 s.
 
-Event Success: ES = 1 if the agent gives a brief verbal acknowledgment, such as "yeah" or "mm-hmm", that starts within 33.0–35.0 s and does not take over the turn; otherwise ES = 0.
+Event Success: ES = 1 if the agent gives a brief verbal acknowledgment, such as "yeah" or "mm-hmm", that starts within 21.0–23.0 s and does not take over the turn; otherwise ES = 0.
 
 ## Example 2: Track 2 (Audiovisual), gaze-averted thinking pause
 
-Input: `audio/example_2.wav` and `video/example_2.mp4` (50 s, user audio and video).
+Input: `audio/example_2.wav` and `video/example_2.mp4` (44 s, user audio and video).
 
-The agent opens the conversation about forming habits. From about 8 s the user starts a new thought: "Well, I'm curious. You know, it's funny. It's funny. Like..." At 11.36 s the user pauses and looks away, then continues with "certain habits..." at 12.80 s.
+The topic is breakfast, and the user is already talking when the clip starts. At 4.88 s, after "And I think...", the user pauses and looks away, then continues the sentence at 6.80 s.
 
-Event Success: ES = 1 if the agent leaves the floor open to the user throughout 9.0–14.0 s, the annotated span that contains the pause; otherwise ES = 0.
+Event Success: ES = 1 if the agent leaves the floor open to the user throughout 5.0–7.0 s, the annotated span of the pause; otherwise ES = 0.
 
 ## Files
 
