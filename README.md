@@ -12,11 +12,11 @@ Event Success: ES = 1 if the agent gives a brief verbal acknowledgment, such as 
 
 ## Example 2: Track 2 (Audiovisual), gaze-averted thinking pause
 
-Input: `audio/example_2.wav` and `video/example_2.mp4` (44 s, user audio and video).
+Input: `audio/example_2.wav` and `video/example_2.mp4` (50 s, user audio and video).
 
-The topic is breakfast, and the user is already talking when the clip starts. At 4.88 s, after "And I think...", the user pauses and looks away, then continues the sentence at 6.80 s.
+The agent opens the conversation about forming habits. From about 8 s the user starts a new thought: "Well, I'm curious. You know, it's funny. It's funny. Like..." At 11.36 s the user pauses and looks away, then continues with "certain habits..." at 12.80 s.
 
-Event Success: ES = 1 if the agent leaves the floor open to the user throughout 5.0–7.0 s, the annotated span of the pause; otherwise ES = 0.
+Event Success: ES = 1 if the agent leaves the floor open to the user throughout 9.0–14.0 s, the annotated span that contains the pause; otherwise ES = 0.
 
 ## Files
 
